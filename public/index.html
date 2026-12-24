@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruleta entre amics</title>
+<meta name="description" content="Aposta des del mòbil mentre la ruleta gira a taula.">
+<meta property="og:title" content="T’esperem a la ruleta">
+<meta property="og:description" content="Entra, posa el teu nom i comença amb 100 fitxes.">
+<meta name="theme-color" content="#0a1712">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="app.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&family=Oswald:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="gGold" x1="-70" y1="-70" x2="70" y2="70" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbe6a8"/><stop offset=".3" stop-color="#c8943c"/><stop offset=".5" stop-color="#f6d98e"/><stop offset=".72" stop-color="#a87328"/><stop offset="1" stop-color="#f0cd7c"/></linearGradient>
+  <radialGradient id="gBall" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#fff3c9"/><stop offset=".4" stop-color="#e2b658"/><stop offset="1" stop-color="#8a5a1c"/></radialGradient>
+  <linearGradient id="gArm" x1="0" x2="1"><stop offset="0" stop-color="#9a6a24"/><stop offset=".45" stop-color="#fbe3a0"/><stop offset="1" stop-color="#a87328"/></linearGradient>
+  <radialGradient id="gShade" cx="0" cy="0" r="99" gradientUnits="userSpaceOnUse"><stop offset=".88" stop-opacity=".45"/><stop offset=".94" stop-opacity="0"/><stop offset="1" stop-opacity=".4"/></radialGradient>
+  <radialGradient id="gPocket" cx="0" cy="0" r="68" gradientUnits="userSpaceOnUse"><stop offset=".67" stop-opacity=".5"/><stop offset=".78" stop-opacity="0"/><stop offset=".93" stop-opacity="0"/><stop offset="1" stop-opacity=".45"/></radialGradient>
+  <radialGradient id="gHub" cx="0" cy="0" r="46" gradientUnits="userSpaceOnUse"><stop offset="0" stop-opacity=".1"/><stop offset="1" stop-opacity=".5"/></radialGradient>
+  <clipPath id="wRim"><circle r="99"/></clipPath><clipPath id="wHub"><circle r="46"/></clipPath>
+</defs></svg>
+<div id="app"></div>
+<div id="sheet" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="offline" role="status" hidden>Sense connexió. Tornant a connectar…</div>
+<script src="qr.js"></script>
+<script src="board.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
